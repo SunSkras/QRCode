@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "码上扫 · 网页二维码与截图识码",
+  "short_name": "码上扫",
+  "version": "1.0.0",
+  "description": "将当前网页生成二维码，或截取当前页面、框选识别其中的二维码。所有内容均在本机处理。",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "码上扫 · 网页二维码与截图识码",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

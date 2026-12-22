@@ -1,0 +1,160 @@
+/* 码上扫 · 页面内框选与结果面板样式（注入到当前页面） */
+.__ms-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483646 !important;
+  cursor: crosshair !important;
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  touch-action: none !important;
+  background: transparent !important;
+}
+.__ms-shade {
+  position: fixed !important;
+  z-index: 2147483646 !important;
+  background: rgba(0, 0, 0, 0.45) !important;
+  pointer-events: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  box-sizing: border-box !important;
+}
+.__ms-sel {
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  border: 2px solid #ff9966 !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.85), 0 0 0 9999px rgba(0, 0, 0, 0) !important;
+  background: transparent !important;
+  box-sizing: border-box !important;
+  pointer-events: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.__ms-hint {
+  position: fixed !important;
+  top: 16px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  z-index: 2147483647 !important;
+  font: 500 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif !important;
+  color: #fff !important;
+  background: rgba(20, 20, 20, 0.78) !important;
+  padding: 8px 14px !important;
+  border-radius: 999px !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25) !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+}
+.__ms-toast {
+  position: fixed !important;
+  left: 50% !important;
+  bottom: 40px !important;
+  transform: translateX(-50%) !important;
+  z-index: 2147483647 !important;
+  font: 500 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif !important;
+  color: #fff !important;
+  background: rgba(20, 20, 20, 0.85) !important;
+  padding: 10px 18px !important;
+  border-radius: 8px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3) !important;
+  opacity: 0 !important;
+  transform: translateX(-50%) translateY(8px) !important;
+  transition: opacity 0.2s ease, transform 0.2s ease !important;
+  pointer-events: none !important;
+  max-width: 80vw !important;
+  box-sizing: border-box !important;
+}
+.__ms-toast.is-visible {
+  opacity: 1 !important;
+  transform: translateX(-50%) translateY(0) !important;
+}
+.__ms-panel {
+  position: fixed !important;
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+  z-index: 2147483647 !important;
+  width: 420px !important;
+  max-width: calc(100vw - 32px) !important;
+  background: #ffffff !important;
+  border-radius: 12px !important;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28) !important;
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif !important;
+  color: #1a1a1a !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+.__ms-panel-head {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 12px 16px !important;
+  background: #1b5247 !important;
+  color: #fff !important;
+}
+.__ms-panel-title {
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+.__ms-icon-btn {
+  border: 0 !important;
+  background: transparent !important;
+  color: #fff !important;
+  font-size: 16px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  padding: 4px 8px !important;
+  border-radius: 6px !important;
+}
+.__ms-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.18) !important;
+}
+.__ms-panel-text {
+  display: block !important;
+  width: 100% !important;
+  min-height: 84px !important;
+  max-height: 180px !important;
+  box-sizing: border-box !important;
+  border: 0 !important;
+  padding: 14px 16px !important;
+  font: 13px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+  color: #0f2a22 !important;
+  background: #f6f4ef !important;
+  resize: vertical !important;
+  outline: none !important;
+}
+.__ms-panel-foot {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  padding: 12px 16px !important;
+}
+.__ms-btn {
+  border: 1px solid #d9d5cd !important;
+  background: #ffffff !important;
+  color: #333 !important;
+  font: 500 13px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif !important;
+  padding: 8px 14px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  box-sizing: border-box !important;
+}
+.__ms-btn:hover {
+  background: #f2f0ea !important;
+}
+.__ms-btn-accent {
+  background: #1b5247 !important;
+  border-color: #1b5247 !important;
+  color: #fff !important;
+}
+.__ms-btn-accent:hover {
+  background: #16453c !important;
+}
+.__ms-btn-link {
+  color: #0a6b8c !important;
+  border-color: #bfe0ea !important;
+  background: #f0f8fb !important;
+}
+.__ms-btn-link:hover {
+  background: #e2f1f6 !important;
+}
